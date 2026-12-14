@@ -16,6 +16,7 @@
 | **[Guess What?](https://github.com/okmissty/GuessWhat-)** | A 2D HTML/JS/CSS multiplayer game built for my AI Game Development research (Spring 2026). A player types a prompt, an AI generates images from it, and everyone guesses the prompt from the pictures. *(Main repo private during research; this repo previews the game.)* | `HTML` · `JS` · `CSS` · `AI` |
 | **[Hyperfreeze](https://github.com/okmissty/hyperfreeze)** *(Alpha)* | A game set in a space-themed cafe serving out-of-this-world concoctions, inspired by Galaxy Diner in Richmond, VA. | `Godot` · `GDScript` |
 | **[Dresscode](https://github.com/okmissty/Dresscode)** | A web-based dress-up game where users drag and drop clothes onto a character. Every asset and line of code is my own. | `JavaScript` · `HTML/CSS` |
+| **[Unhinged](https://missty.itch.io/unhinged)** | Unhinged is a comedy deduction game where you play an undercover monster hunter on a dating app with a rising body count, testing your matches with old superstitions to work out who's a monster and who's just very superstitious. | `JavaScript` · `HTML/CSS` |
 
 ### 🌐 Web Projects
 | 🧩 Project | ⚙️ Description | 🔧 Built With |
