@@ -1,7 +1,4 @@
-<h1 align="center">Hello World, my name is Tyeon! </h1>
-<p align="center">
-  <em>Seeking New Grad and Part-Time roles!</em>
-</p>
+<h1 align="center">I'm Tyeon! </h1>
 
 ## 💫 About Me
 ⭐ (Tie-on) she/her <br>
